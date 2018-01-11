@@ -1,3 +1,4 @@
 - https://github.com/qu-reeds/log/wiki
+  - rename/automate --> https://github.com/qu-reeds/loc-log/wiki ?
 - https://github.com/qu-reeds/pen/wiki
 - https://github.com/qu-reeds/web-log/wiki/
