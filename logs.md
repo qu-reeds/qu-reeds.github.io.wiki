@@ -1,0 +1,3 @@
+- https://github.com/qu-reeds/log/wiki
+- https://github.com/qu-reeds/pen/wiki
+- https://github.com/qu-reeds/web-log/wiki/
